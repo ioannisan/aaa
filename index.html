@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Футбольный мир | Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon">⚽</span>
+                <span class="logo-text">FOOT<span>DYNASTY</span></span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="#" class="nav-link" data-page="legends">Легенды футбола</a>
+                <a href="#" class="nav-link" data-page="facts">Интересные факты</a>
+                <a href="#" class="nav-link" data-page="records">Рекорды & статистика</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+    <main id="app-root">
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 Football Dynasty — всё для фанатов великой игры. Данные основаны на истории футбола.</p>
+            <div class="footer-links">
+                <span>🏆 In memory of legends</span>
+                <span>⚡ Больше фактов каждый день</span>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const homePage = `
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Футбол. Страсть. Величие.</h1>
+                        <p>Игра, объединяющая миллиарды. От дворовых полей до стадионов мировых чемпионатов. Добро пожаловать в мир, где каждый мяч пишет историю.</p>
+                        <a href="#" class="btn-primary" data-nav="legends">Изучить легенд →</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-card"><span>4 млрд</span><span>болельщиков</span></div>
+                        <div class="stat-card"><span>211</span><span>стран-членов FIFA</span></div>
+                        <div class="stat-card"><span>150+</span><span>лет истории</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features-grid">
+                <div class="container">
+                    <h2 class="section-title">Что вы найдёте на нашем портале?</h2>
+                    <div class="feature-cards">
+                        <div class="feature-card">
+                            <div class="feature-icon">🏅</div>
+                            <h3>Легенды футбола</h3>
+                            <p>Пеле, Марадона, Криштиану, Месси — имена, которые навсегда вписаны золотыми буквами.</p>
+                            <a href="#" class="text-link" data-nav="legends">Узнать больше →</a>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">📖</div>
+                            <h3>Интересные факты</h3>
+                            <p>Кто забил самый быстрый гол? Самый крупный счёт? Удивительные истории с футбольных полей.</p>
+                            <a href="#" class="text-link" data-nav="facts">Открыть факты →</a>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🏆</div>
+                            <h3>Рекорды и статистика</h3>
+                            <p>Больше всех Лиг чемпионов, «Золотых мячей» и другие уникальные достижения.</p>
+                            <a href="#" class="text-link" data-nav="records">Смотреть рекорды →</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        `;
+        const legendsPage = `
+            <section class="page-header">
+                <div class="container">
+                    <h1>⚡ Легенды футбола</h1>
+                    <p>Игроки, изменившие игру и вдохновляющие миллионы.</p>
+                </div>
+            </section>
+            <section class="legends-gallery">
+                <div class="container">
+                    <div class="legends-grid">
+                        <div class="legend-card">
+                            <div class="legend-img">🇧🇷</div>
+                            <h3>Пеле (Эдсон Арантис ду Насименту)</h3>
+                            <p>Единственный футболист, выигравший три чемпионата мира (1958, 1962, 1970). 1281 гол в карьере — символ бразильского футбола.</p>
+                        </div>
+                        <div class="legend-card">
+                            <div class="legend-img">🇦🇷</div>
+                            <h3>Диего Марадона</h3>
+                            <p>Гениальный дриблинг, «Рука Бога» и лучший гол XX века. Привел Аргентину к победе на ЧМ-1986.</p>
+                        </div>
+                        <div class="legend-card">
+                            <div class="legend-img">🇵🇹</div>
+                            <h3>Криштиану Роналду</h3>
+                            <p>5 «Золотых мячей», рекордсмен по голам в Лиге чемпионов (140+), лучший бомбардир в истории футбола (официально).</p>
+                        </div>
+                        <div class="legend-card">
+                            <div class="legend-img">🇦🇷</div>
+                            <h3>Лионель Месси</h3>
+                            <p>8 «Золотых мячей», чемпион мира 2022, абсолютный лидер по голевым передачам. Волшебство левой ногой.</p>
+                        </div>
+                        <div class="legend-card">
+                            <div class="legend-img">🇫🇷</div>
+                            <h3>Зинедин Зидан</h3>
+                            <p>Изящество и «Зидан-финт». Победный гол в финале ЛЧ-2002 и легендарный тренерский дубль с Реалом.</p>
+                        </div>
+                        <div class="legend-card">
+                            <div class="legend-img">🇳🇱</div>
+                            <h3>Йохан Кройф</h3>
+                            <p>Лидер тотального футбола, три «Золотых мяча», философия, которая изменила «Барселону» и Аякс.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="container back-home-wrap">
+                <a href="#" class="btn-secondary" data-nav="home">← Вернуться на главную</a>
+            </div>
+        `;
+        const factsPage = `
+            <section class="page-header">
+                <div class="container">
+                    <h1>🤯 Интересные факты</h1>
+                    <p>Невероятные цифры, курьезы и достижения, о которых вы могли не знать.</p>
+                </div>
+            </section>
+            <section class="facts-content">
+                <div class="container">
+                    <div class="facts-list">
+                        <div class="fact-item">
+                            <h3>🏆 Кто больше всех выиграл Лигу чемпионов (как игрок)?</h3>
+                            <p><strong>Франсиско Хенто</strong> («Реал Мадрид») — 6 кубков (1956, 1957, 1958, 1959, 1960, 1966). Среди современных — <strong>Тони Кроос, Дани Карвахаль, Модрич, Начо</strong> (по 6 титулов). Пако Хенто остается уникальным рекордсменом по количеству финалов (8).</p>
+                        </div>
+                        <div class="fact-item">
+                            <h3>⚽ Самый быстрый гол в истории футбола</h3>
+                            <p>Принадлежит бразильцу <strong>Фреду</strong> (за «Америка-Минейро») — 2,9 секунды! В официальных матчах рекорд — 7 секунд (Нвакали).
+
+В Лиге чемпионов самый быстрый гол — 10,9 секунд (Йенс Леманн? нет, Рой Макай за Баварию). Абсолютный рекорд в ЛЧ — <strong>Жонатан Калу</strong> (9 сек)</p>
+                        </div>
+                        <div class="fact-item">
+                            <h3>🌍 Рекорд по количеству голов за карьеру</h3>
+                            <p>Официально признанный рекорд — <strong>Йозеф Бицан</strong> (более 805 голов). Среди активных — Криштиану Роналду (более 870 официальных голов) и Лионель Месси (800+).</p>
+                        </div>
+                        <div class="fact-item">
+                            <h3>🇪🇺 Кто выиграл больше всех Лиг чемпионов среди клубов?</h3>
+                            <p>«<strong>Реал Мадрид</strong>» — 14 титулов (последний в 2024). Далее: «Милан» (7), «Бавария» и «Ливерпуль» (по 6).</p>
+                        </div>
+                        <div class="fact-item">
+                            <h3>🥇 Единственный вратарь, получивший «Золотой мяч»</h3>
+                            <p><strong>Лев Яшин</strong> (1963). «Черный паук» — легенда советского и мирового футбола, единственный голкипер с этой наградой.</p>
+                        </div>
+                        <div class="fact-item">
+                            <h3>📅 Самая крупная победа в истории международных матчей</h3>
+                            <p>Австралия — Американское Самоа (31:0) — 2001 год. Арчи Томпсон забил 13 голов.</p>
+                        </div>
+                        <div class="fact-item fun-fact">
+                            <h3>🎩 Курьез: футболист, удаленный в первой секунде матча</h3>
+                            <p>Дэвид Прэтт (Кроссфарм Парк) — за удар соперника до стартового свистка. Неповторимый рекорд!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="container back-home-wrap">
+                <a href="#" class="btn-secondary" data-nav="home">← На главную</a>
+            </div>
+        `;
+        const recordsPage = `
+            <section class="page-header">
+                <div class="container">
+                    <h1>📊 Рекорды & статистика</h1>
+                    <p>Цифры, которые поражают воображение. Кто больше, быстрее, сильнее?</p>
+                </div>
+            </section>
+            <section class="records-wrapper">
+                <div class="container">
+                    <div class="records-grid">
+                        <div class="record-card gold">
+                            <div class="record-num">01</div>
+                            <h4>Лучший бомбардир в истории ЛЧ</h4>
+                            <p><strong>Криштиану Роналду</strong> — 140 голов. На втором месте Лионель Месси (129), третий — Роберт Левандовски (94).</p>
+                        </div>
+                        <div class="record-card silver">
+                            <div class="record-num">02</div>
+                            <h4>Больше всех «Золотых мячей»</h4>
+                            <p><strong>Лионель Месси</strong> — 8 наград (2009,2010,2011,2012,2015,2019,2021,2023). Криштиану — 5.</p>
+                        </div>
+                        <div class="record-card bronze">
+                            <div class="record-num">03</div>
+                            <h4>Самая длинная беспроигрышная серия</h4>
+                            <p>«Милан» — 58 матчей подряд в Серии А (1991-1993). Среди сборных — Испания (35 матчей, 2007-2009).</p>
+                        </div>
+                        <div class="record-card">
+                            <div class="record-num">04</div>
+                            <h4>Лучший бомбардир чемпионатов мира</h4>
+                            <p><strong>Мирослав Клозе</strong> (Германия) — 16 голов. Следом Роналдо (15), Герд Мюллер (14).</p>
+                        </div>
+                        <div class="record-card">
+                            <div class="record-num">05</div>
+                            <h4>Самый дорогой трансфер в истории</h4>
+                            <p>Неймар — из «Барселоны» в «ПСЖ» (222 млн €, 2017). Также Килиан Мбаппе (180 млн).</p>
+                        </div>
+                        <div class="record-card">
+                            <div class="record-num">06</div>
+                            <h4>Кто чаще всего выигрывал Лигу Европы/Кубок УЕФА?</h4>
+                            <p>«Севилья» — 7 раз, абсолютный рекорд. На втором месте «Ливерпуль», «Ювентус» (по 3).</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="container back-home-wrap">
+                <a href="#" class="btn-secondary" data-nav="home">← Вернуться на главную</a>
+            </div>
+        `;
+        function renderPage(pageId) {
+            const appRoot = document.getElementById('app-root');
+            if (!appRoot) return;
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                const linkPage = link.getAttribute('data-page');
+                if (pageId === 'home' && link.getAttribute('href') === 'index.html') {
+                    link.classList.add('active');
+                } else if (linkPage === pageId) {
+                    link.classList.add('active');
+                } else if (pageId === 'home' && linkPage === null && link.getAttribute('href') === 'index.html') {
+                    link.classList.add('active');
+                }
+            });
+
+            let content = '';
+            if (pageId === 'home') {
+                content = homePage;
+                document.title = 'Футбольный мир | Главная';
+            } else if (pageId === 'legends') {
+                content = legendsPage;
+                document.title = 'Футбол | Легенды футбола';
+            } else if (pageId === 'facts') {
+                content = factsPage;
+                document.title = 'Футбол | Интересные факты';
+            } else if (pageId === 'records') {
+                content = recordsPage;
+                document.title = 'Футбол | Рекорды и статистика';
+            } else {
+                content = homePage;
+            }
+
+            appRoot.innerHTML = content;
+            attachDynamicNavEvents();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        function attachDynamicNavEvents() {
+            const navLinksInside = document.querySelectorAll('[data-nav]');
+            navLinksInside.forEach(link => {
+                link.removeEventListener('click', handleNavClick);
+                link.addEventListener('click', handleNavClick);
+            });
+        }
+
+        function handleNavClick(e) {
+            e.preventDefault();
+            const target = this.getAttribute('data-nav');
+            if (target === 'legends') renderPage('legends');
+            else if (target === 'facts') renderPage('facts');
+            else if (target === 'records') renderPage('records');
+            else if (target === 'home') renderPage('home');
+        }
+        function setupMainNavigation() {
+            const legendsLink = document.querySelector('.nav-link[data-page="legends"]');
+            const factsLink = document.querySelector('.nav-link[data-page="facts"]');
+            const recordsLink = document.querySelector('.nav-link[data-page="records"]');
+            const homeLink = document.querySelector('.nav-link[href="index.html"]');
+            
+            if (legendsLink) {
+                legendsLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    renderPage('legends');
+                });
+            }
+            if (factsLink) {
+                factsLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    renderPage('facts');
+                });
+            }
+            if (recordsLink) {
+                recordsLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    renderPage('records');
+                });
+            }
+            if (homeLink) {
+                homeLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    renderPage('home');
+                });
+            }
+        }
+        function initMobileMenu() {
+            const menuBtn = document.querySelector('.mobile-menu-btn');
+            const nav = document.querySelector('.main-nav');
+            if (menuBtn && nav) {
+                menuBtn.addEventListener('click', () => {
+                    nav.classList.toggle('open');
+                    menuBtn.classList.toggle('active');
+                });
+                const navLinks = document.querySelectorAll('.main-nav .nav-link');
+                navLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        nav.classList.remove('open');
+                        menuBtn.classList.remove('active');
+                    });
+                });
+            }
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+            renderPage('home');
+            setupMainNavigation();
+            initMobileMenu();
+        });
+    </script>
+</body>
+</html>

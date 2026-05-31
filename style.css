@@ -1,0 +1,457 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0a0f1e;
+    color: #eef2ff;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.site-header {
+    background: rgba(10, 15, 30, 0.95);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.7rem;
+    font-weight: 800;
+}
+
+.logo-icon {
+    font-size: 2rem;
+}
+
+.logo-text {
+    font-family: 'Bebas Neue', cursive;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #fff 30%, #3b82f6 80%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.logo-text span {
+    color: #3b82f6;
+    background: none;
+    -webkit-background-clip: unset;
+    background-clip: unset;
+}
+
+.main-nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-link {
+    color: #cbd5e6;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+    font-size: 1rem;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: white;
+    border-bottom-color: #3b82f6;
+}
+
+.mobile-menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.mobile-menu-btn span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+.hero {
+    padding: 80px 0 60px;
+    background: linear-gradient(145deg, #0f1425 0%, #070b14 100%);
+    border-bottom: 1px solid rgba(59,130,246,0.2);
+}
+
+.hero .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    background: linear-gradient(to right, #ffffff, #60a5fa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #a3b3d6;
+    margin-bottom: 32px;
+    max-width: 550px;
+}
+
+.btn-primary {
+    background: linear-gradient(95deg, #2563eb, #1d4ed8);
+    padding: 14px 32px;
+    border-radius: 40px;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    box-shadow: 0 10px 20px -5px rgba(37,99,235,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 25px -8px #2563eb;
+}
+
+.hero-stats {
+    flex: 1;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(8px);
+    padding: 24px 20px;
+    border-radius: 32px;
+    text-align: center;
+    min-width: 120px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.stat-card span:first-child {
+    font-size: 2rem;
+    font-weight: 800;
+    display: block;
+    color: #60a5fa;
+}
+
+.stat-card span:last-child {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+.features-grid {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 48px;
+    font-weight: 700;
+}
+
+.feature-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+}
+
+.feature-card {
+    background: #111827;
+    padding: 32px 24px;
+    border-radius: 28px;
+    flex: 1;
+    min-width: 240px;
+    transition: all 0.25s;
+    border: 1px solid #1f2a3e;
+    text-align: center;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #3b82f6;
+    background: #0f172a;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #9ca3af;
+    margin-bottom: 20px;
+}
+
+.text-link {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ===== СТРАНИЦЫ: ОБЩИЕ БЛОКИ ===== */
+.page-header {
+    background: linear-gradient(115deg, #0f172a, #020617);
+    padding: 60px 0 50px;
+    text-align: center;
+    border-bottom: 1px solid #1e293b;
+}
+
+.page-header h1 {
+    font-size: 2.7rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.page-header p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+}
+
+/* Легенды грид */
+.legends-gallery {
+    padding: 60px 0;
+}
+
+.legends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 32px;
+}
+
+.legend-card {
+    background: #0f172a;
+    border-radius: 28px;
+    padding: 24px;
+    transition: 0.2s;
+    border: 1px solid #1e293b;
+}
+
+.legend-card:hover {
+    border-color: #3b82f6;
+    transform: scale(1.02);
+}
+
+.legend-img {
+    font-size: 3rem;
+    margin-bottom: 16px;
+    background: #1e293b;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100px;
+    font-weight: 800;
+}
+
+.legend-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.legend-card p {
+    color: #cbd5e1;
+}
+
+/* Факты */
+.facts-content {
+    padding: 60px 0;
+}
+
+.facts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.fact-item {
+    background: #0f172a;
+    border-radius: 24px;
+    padding: 28px;
+    border-left: 6px solid #3b82f6;
+}
+
+.fact-item h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    color: #facc15;
+}
+.fact-item p {
+    color: #cbd5e6;
+}
+
+.fun-fact {
+    background: linear-gradient(145deg, #1e1b2a, #0f0c1a);
+    border-left-color: #f97316;
+}
+.records-wrapper {
+    padding: 60px 0;
+}
+.records-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 28px;
+}
+.record-card {
+    background: rgba(15, 23, 42, 0.9);
+    border-radius: 24px;
+    padding: 28px;
+    position: relative;
+    border: 1px solid #2d3a5e;
+    transition: 0.2s;
+}
+.record-card:hover {
+    background: #1e293b;
+}
+.record-num {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #3b82f6;
+    opacity: 0.3;
+    position: absolute;
+    top: 20px;
+    right: 24px;
+}
+.record-card h4 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.record-card p {
+    color: #cbd5e6;
+}
+.gold .record-num { color: #fbbf24; opacity: 0.5; }
+.silver .record-num { color: #94a3b8; opacity: 0.5; }
+.bronze .record-num { color: #cd7f32; opacity: 0.5; }
+.back-home-wrap {
+    text-align: center;
+    margin: 20px 0 60px;
+}
+.btn-secondary {
+    background: transparent;
+    border: 2px solid #3b82f6;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-weight: 600;
+    color: #3b82f6;
+    text-decoration: none;
+    transition: 0.2s;
+    display: inline-block;
+}
+.btn-secondary:hover {
+    background: #3b82f6;
+    color: white;
+}
+.site-footer {
+    background: #030712;
+    padding: 40px 0;
+    margin-top: 40px;
+    text-align: center;
+    border-top: 1px solid #1e293b;
+}
+.footer-links {
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+@media (max-width: 768px) {
+    .header-container {
+        flex-wrap: wrap;
+    }
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 20px;
+        background: #0f1422;
+        padding: 20px;
+        border-radius: 24px;
+    }
+    .main-nav.open {
+        display: flex;
+    }
+    .mobile-menu-btn {
+        display: flex;
+    }
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    .hero-stats {
+        margin-top: 20px;
+    }
+    .section-title {
+        font-size: 1.7rem;
+    }
+    .feature-card, .legend-card, .record-card {
+        min-width: 100%;
+    }
+    .footer-links {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .legends-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 480px) {
+    .container {
+        padding: 0 18px;
+    }
+    .stat-card {
+        padding: 16px;
+        min-width: 100px;
+    }
+    .stat-card span:first-child {
+        font-size: 1.5rem;
+    }
+}
